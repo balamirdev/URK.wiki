@@ -1,1 +1,1 @@
-[url=https://ibb.co/mweXy7][img]https://preview.ibb.co/mB5SWS/analysis_Home.png[/img][/url]
+<a href="https://ibb.co/mweXy7"><img src="https://thumb.ibb.co/mweXy7/analysis_Home.png" alt="analysis_Home" border="0"></a>
