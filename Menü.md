@@ -1,9 +1,8 @@
 ## DASHBOARD
 
 ## ANALYSIS
-*[Analysis Home](https://github.com/balamirdev/UpRankKing/wiki/Analysis-Home)
-
-*[Negative Comments](https://github.com/balamirdev/UpRankKing/wiki/Negative-Comments)
+[Analysis Home](https://github.com/balamirdev/UpRankKing/wiki/Analysis-Home)
+[Negative Comments](https://github.com/balamirdev/UpRankKing/wiki/Negative-Comments)
 
 - analysis details (for each property) http://207.154.212.149/properties/1
 - negative comments
