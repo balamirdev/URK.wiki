@@ -1,7 +1,7 @@
 ## DASHBOARD
 
 ## ANALYSIS
-* Analysis Home 
+[Analysis Home](https://github.com/balamirdev/UpRankKing/wiki/Analysis-Home)
 
 - analysis details (for each property) http://207.154.212.149/properties/1
 - negative comments
