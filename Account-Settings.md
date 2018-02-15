@@ -1,1 +1,1 @@
-![](https://www.balamir.net/projects/URK/settings-account.jpg)
+![](https://www.balamir.net/projects/URK/settings-account.png)
