@@ -16,8 +16,10 @@
 * boosting
 
 ## MARKET
+* Market
 
 ## ALERT
+* Alert
 
 ## SETTINGS
  - account settings
