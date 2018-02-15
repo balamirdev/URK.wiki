@@ -5,15 +5,17 @@
 
 [Negative Comments](https://github.com/balamirdev/UpRankKing/wiki/Negative-Comments)
 
-
 ## REPORTS
 [Reports](https://github.com/balamirdev/UpRankKing/wiki/Reports)
 
 ## OPTIMIZE
-- Handling Negative Comments
--- Legal solutions
--- Technical solutions
-- boosting
+* Optimize Home
+* Handling Negative Comments
+* Legal solutions
+* Technical solutions
+* boosting
+
+## MARKET
 
 ## ALERT
 
