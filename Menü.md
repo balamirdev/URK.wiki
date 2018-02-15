@@ -23,10 +23,14 @@
 
 ## SETTINGS
 [Account Settings](https://github.com/balamirdev/URK/wiki/Account-Settings)
+
 [Payment Settings](https://github.com/balamirdev/URK/wiki/Payment-Settings)
+
 [Invoices](https://github.com/balamirdev/URK/wiki/Invoices)
- - password
- - properties (add/edit/remove property)
+
+[Password](https://github.com/balamirdev/URK/wiki/Password)
+
+[Properties](https://github.com/balamirdev/URK/wiki/Properties)
 
 ## HELP
  - user guide 
