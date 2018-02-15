@@ -8,7 +8,8 @@ Toplam Yorum sayisi, Toplam Puanlarin ortalamasi (1,2,3,4,5 yildiz sayilari), yo
 Bu bölümü üstte verme sebebimiz insanlarin Google'a önem veriyor olmasindan geliyor.
 
 Mavi kutucuklarla gösterilen alanlar ise sahip olunan her bir property.
-Sol üst tarafta logo, sag üst tarafta ayrintilar sayfasina giden buton.
+Sol üst tarafta logo, sag üst tarafta ayrintilar sayfasina giden buton. ilgili sablon: http://207.154.212.149/properties/1
+
 orta kisimda (yukarida secilen son X gün, ay seciminden dogan) chart
 alt mavi kisimda ise o sosyal medya sitesinden alinan sonuclar (kimisinden like, puan, yorum vs.)
 Bu kutulardan property adedince pespese siralanmali. Logolari ile benzer renkte kutular secilmeli.
