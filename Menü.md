@@ -22,9 +22,9 @@
 * Alert
 
 ## SETTINGS
- - account settings
- - payment settings
- - invoices
+[Account Settings](https://github.com/balamirdev/URK/wiki/Account-Settings)
+[Payment Settings](https://github.com/balamirdev/URK/wiki/Payment-Settings)
+[Invoices](https://github.com/balamirdev/URK/wiki/Invoices)
  - password
  - properties (add/edit/remove property)
 
