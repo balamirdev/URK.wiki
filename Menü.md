@@ -11,9 +11,9 @@
 ## OPTIMIZE
 * Optimize Home
 * Handling Negative Comments
-* Legal solutions
-* Technical solutions
-* boosting
+* Legal Solutions
+* Technical Solutions
+* Boosting
 
 ## MARKET
 * Market
