@@ -5,11 +5,9 @@
 
 [Negative Comments](https://github.com/balamirdev/UpRankKing/wiki/Negative-Comments)
 
-- analysis details (for each property) http://207.154.212.149/properties/1
-- negative comments
 
 ## REPORTS
-- reports list
+[Reports](https://github.com/balamirdev/UpRankKing/wiki/Reports)
 
 ## OPTIMIZE
 - Handling Negative Comments
