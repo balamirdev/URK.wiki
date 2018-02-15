@@ -33,9 +33,9 @@
 [Properties](https://github.com/balamirdev/URK/wiki/Properties)
 
 ## HELP
- - user guide 
- - faq
- - support
+* User Guide 
+* FAQ
+* Support
 
 
 
