@@ -1,0 +1,1 @@
+- Analysis sayfasinda detaylar butonu ve detaylar sayfasi yok. (https://github.com/balamirdev/URK/wiki/Analysis-Home sayfasinda 3. paragraf) ilk sablonda vardi böyle bir detay sayfasi, timelines üzerinde gösteriyordu, cok da güzeldi.
